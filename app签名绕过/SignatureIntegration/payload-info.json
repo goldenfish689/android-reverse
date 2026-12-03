@@ -1,0 +1,13 @@
+{
+  "applicationId": "com.example.helloword",
+  "minSdk": 28,
+  "abi": "arm64-v8a",
+  "files": {
+    "copy-to-app/src/main/assets/demonstration-cert.der": "11fd853a96fa0e4e26eecefe95c64e0b555fe164390da3160fed41e066d0cdf3",
+    "copy-to-app/src/main/assets/signature-module.dex": "37c85f55958a99ae92941900c7b0933577be7ca837c88616679bf8879985e12c",
+    "copy-to-app/src/main/java/com/example/helloword/signature/SignatureChecks.java": "4b64ea3bbfe97c101f00c95ea4b7fa0ba5826a49eadbc7ccff38f851dca87740",
+    "copy-to-app/src/main/java/com/example/helloword/signature/SignatureRuntime.java": "71a0b4f53eca77c224ea6842fe84bc504263f34a5bbbfb87207ccaf11634c337",
+    "copy-to-app/src/main/java/com/example/helloword/signature/SignatureTestActivity.java": "00ff34e8e985d895e0fe02e49b180748bead2c656def4b4a180cf31094945b31",
+    "copy-to-app/src/main/jniLibs/arm64-v8a/libpinecompat.so": "52419886c7aae069f1e3c188b650765778a68349172067f8e370731f9f5177f7"
+  }
+}
