@@ -7,7 +7,7 @@
 
 [APP协议分析 / 算法还原 / 数据爬虫 / 脱壳修复]
 
-Android 逆向接单（Telegram：@mingjun689）
+明君工作室 （Telegram：@mingjun689）|逆向接单
 
 
 1,	客户项目
